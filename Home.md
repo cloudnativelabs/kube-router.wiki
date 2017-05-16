@@ -12,3 +12,7 @@ Demo of Kube-router's IPVS based Kubernetes network service proxy
 ## Design details of Network Policy controller in Kube-router
 
 https://cloudnativelabs.github.io/post/2017-05-1-kube-network-policies/
+
+Demo of Kube-router's iptables based implementaton of network policies
+
+[![asciicast](https://asciinema.org/a/120735.png)](https://asciinema.org/a/120735)
