@@ -4,9 +4,11 @@ Kube-router consist of 3 core components
 
 * [Network Services Controller](https://github.com/cloudnativelabs/kube-router/blob/master/app/controllers/network_services_controller.go)
 * [Network Policy Controller](https://github.com/cloudnativelabs/kube-router/blob/master/app/controllers/network_policy_controller.go)
-* [Network Routers Controller](https://github.com/cloudnativelabs/kube-router/blob/master/app/controllers/network_routes_controller.go)
+* [Network Routes Controller](https://github.com/cloudnativelabs/kube-router/blob/master/app/controllers/network_routes_controller.go)
 
 ## Design details of Network services controller in Kube-router
+
+Network services controller is responsible for reading the services and endpoints information from Kubernetes API server and configure IPVS accordingly.
 
 Please read blog for design details and pros and cons compared to iptables based Kube-proxy
 https://cloudnativelabs.github.io/post/2017-05-10-kube-network-service-proxy/
@@ -16,6 +18,8 @@ Demo of Kube-router's IPVS based Kubernetes network service proxy
 [![asciicast](https://asciinema.org/a/120312.png)](https://asciinema.org/a/120312)
 
 ## Design details of Network Policy controller in Kube-router
+
+Network policy controller is responsible for reading the namespace, network policy and pods information from Kubernetes API server and configure iptables accordingly to provide ingress filter to the pods.
 
 Please read blog for design details of Network Policy controller
 https://cloudnativelabs.github.io/post/2017-05-1-kube-network-policies/
