@@ -3,6 +3,7 @@ Welcome to the kube-router wiki!
 
 ## Design details of Network services controller in Kube-router
 
+Please read blog for design details and pros and cons compared to iptables based Kube-proxy
 https://cloudnativelabs.github.io/post/2017-05-10-kube-network-service-proxy/
 
 Demo of Kube-router's IPVS based Kubernetes network service proxy
@@ -11,6 +12,7 @@ Demo of Kube-router's IPVS based Kubernetes network service proxy
 
 ## Design details of Network Policy controller in Kube-router
 
+Please read blog for design details of Network Policy controller
 https://cloudnativelabs.github.io/post/2017-05-1-kube-network-policies/
 
 Demo of Kube-router's iptables based implementaton of network policies
