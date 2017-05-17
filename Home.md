@@ -2,9 +2,9 @@ Welcome to the kube-router wiki!
 
 Kube-router consist of 3 core components
 
-* [Network Services Controller](https://github.com/cloudnativelabs/kube-router/blob/master/app/controllers/network_services_controller.go)
-* [Network Policy Controller](https://github.com/cloudnativelabs/kube-router/blob/master/app/controllers/network_policy_controller.go)
-* [Network Routes Controller](https://github.com/cloudnativelabs/kube-router/blob/master/app/controllers/network_routes_controller.go)
+* [Network Services Controller](# Network Services Controller)
+* [Network Policy Controller](# Network Policy Controller)
+* [Network Routes Controller](# Network Routes Controller)
 
 ## Network Services Controller
 
