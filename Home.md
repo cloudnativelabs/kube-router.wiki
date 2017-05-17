@@ -27,3 +27,8 @@ https://cloudnativelabs.github.io/post/2017-05-1-kube-network-policies/
 Demo of Kube-router's iptables based implementaton of network policies
 
 [![asciicast](https://asciinema.org/a/120735.png)](https://asciinema.org/a/120735)
+
+
+## Network Routes Controller
+
+[![asciicast](https://asciinema.org/a/120885.png)](https://asciinema.org/a/120885)
