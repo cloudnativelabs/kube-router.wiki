@@ -2,9 +2,9 @@ Welcome to the kube-router wiki!
 
 Kube-router consist of 3 core components
 
-* [Network Services Controller](# Network Services Controller)
-* [Network Policy Controller](# Network Policy Controller)
-* [Network Routes Controller](# Network Routes Controller)
+* [Network Services Controller](#network-services-controller)
+* [Network Policy Controller](#network-policy-controller)
+* [Network Routes Controller](#network-routes-controller)
 
 ## Network Services Controller
 
