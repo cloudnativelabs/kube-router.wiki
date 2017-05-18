@@ -17,6 +17,12 @@ Demo of Kube-router's IPVS based Kubernetes network service proxy
 
 [![asciicast](https://asciinema.org/a/120312.png)](https://asciinema.org/a/120312)
 
+Features:
+- round robin load balancing
+- client IP based session persistence
+- source IP is preserved if service controller is used in conjuction with network routes controller (kube-router with --run-router flag)
+- explicitly request SNAT with --masquerade-all flag
+
 ## Network Policy Controller
 
 Network policy controller is responsible for reading the namespace, network policy and pods information from Kubernetes API server and configure iptables accordingly to provide ingress filter to the pods.
@@ -27,10 +33,6 @@ https://cloudnativelabs.github.io/post/2017-05-1-kube-network-policies/
 Demo of Kube-router's iptables based implementaton of network policies
 
 [![asciicast](https://asciinema.org/a/120735.png)](https://asciinema.org/a/120735)
-
-Features:
-- round robin load balancing
-- client IP based session persistence
 
 
 ## Network Routes Controller
