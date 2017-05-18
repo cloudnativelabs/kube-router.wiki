@@ -28,6 +28,10 @@ Demo of Kube-router's iptables based implementaton of network policies
 
 [![asciicast](https://asciinema.org/a/120735.png)](https://asciinema.org/a/120735)
 
+Features:
+- round robin load balancing
+- client IP based session persistence
+
 
 ## Network Routes Controller
 
