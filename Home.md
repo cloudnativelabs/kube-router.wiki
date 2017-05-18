@@ -21,7 +21,7 @@ Features:
 - round robin load balancing
 - client IP based session persistence
 - source IP is preserved if service controller is used in conjuction with network routes controller (kube-router with --run-router flag)
-- explicitly request SNAT with --masquerade-all flag
+- option to explicitly masquerade (SNAT) with --masquerade-all flag
 
 ## Network Policy Controller
 
