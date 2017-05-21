@@ -37,6 +37,9 @@ Demo of Kube-router's iptables based implementaton of network policies
 
 ## Network Routes Controller
 
-Network routes controller is responsible for reading pod CIDR allocated by controller manager to the node, and advertises the routes to the rest of the nodes in the cluster (BGP peers). Use of BGP is transperent to user for basic pod-to-pod networking. However BGP can be leveraged to other use cases like advertising the cluster ip, routable pod ip etc. Only is such use-cases understanding of BGP and confiration is required.
+Network routes controller is responsible for reading pod CIDR allocated by controller manager to the node, and advertises the routes to the rest of the nodes in the cluster (BGP peers). Use of BGP is transperent to user for basic pod-to-pod networking.
 
 [![asciicast](https://asciinema.org/a/120885.png)](https://asciinema.org/a/120885)
+
+However BGP can be leveraged to other use cases like advertising the cluster ip, routable pod ip etc. Only in such use-cases understanding of BGP and configuration is required. Please see below demo how kube-router advertises cluster IP and pod codes to external BGP router
+[![asciicast](https://asciinema.org/a/121635.png)](https://asciinema.org/a/121635)
